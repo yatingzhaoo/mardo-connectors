@@ -2,6 +2,8 @@
 
 Save, update, and read Markdown in your private Mardo library.
 
+For Gemini CLI, run `gemini extensions install https://github.com/yatingzhaoo/mardo-connectors`. For Claude Code, run `claude mcp add --transport http mardo https://mardo-files.mardo-reader.workers.dev/mcp`. For Cursor, use the mardo entry in `.mcp.json` in your MCP settings.
+
 Connect through OAuth at `https://mardo-files.mardo-reader.workers.dev/mcp` using a remote MCP client. Sign in to Mardo and approve only your own connection. Never paste a connection code into chat.
 
 ## Try it

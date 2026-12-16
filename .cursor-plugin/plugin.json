@@ -1,5 +1,19 @@
 {
   "name": "mardo",
   "version": "1.0.0",
-  "description": "Save, update, and read Markdown in your private Mardo library."
+  "description": "Save, update, and read Markdown in your private Mardo library.",
+  "displayName": "Mardo",
+  "author": {
+    "name": "Mardo"
+  },
+  "homepage": "https://mardoapp.com",
+  "repository": "https://github.com/yatingzhaoo/mardo-connectors",
+  "logo": "assets/logo.png",
+  "category": "productivity",
+  "keywords": [
+    "markdown",
+    "mcp",
+    "notes"
+  ],
+  "mcpServers": "./.mcp.json"
 }
