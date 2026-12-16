@@ -1,0 +1,10 @@
+{
+  "name": "mardo",
+  "version": "1.0.0",
+  "description": "Save, update, and read Markdown in your private Mardo library.",
+  "mcpServers": {
+    "mardo": {
+      "httpUrl": "https://mardo-files.mardo-reader.workers.dev/mcp"
+    }
+  }
+}

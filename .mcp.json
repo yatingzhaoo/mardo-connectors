@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mardo": {
+      "type": "http",
+      "url": "https://mardo-files.mardo-reader.workers.dev/mcp"
+    }
+  }
+}
